@@ -1,0 +1,14 @@
+# Gebaute App (wird mit build.ps1 erzeugt)
+*.exe
+*.pdb
+
+# Build-Ausgaben
+bin/
+obj/
+
+# Windows / Editor
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+.claude/
